@@ -11,6 +11,7 @@ Then, install homebrew if you have not already. After that, we can install the O
 
 ### Step 3
 Add the following lines to the file ~/.R/Makevars using your favourite text editor. It's likely you need to create the .R directory and the file Makevars in it if it doesn't already exist.
+
 `# if you downloaded llvm manually above, replace with your chosen NEW_PATH/clang
 LLVM_LOC = /usr/local/opt/llvm
 CC=$(LLVM_LOC)/bin/clang -fopenmp
