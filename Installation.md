@@ -6,7 +6,7 @@ Install the command line tools. From the terminal, type:
 `xcode-select --install`
 
 ### Step 2
-Then, install homebrew if you have not already. After that, we can install the OpenMP enabled `clang` from the terminal by typing:
+Then, install [homebrew](http://brew.sh/) if you have not already. After that, we can install the OpenMP enabled `clang` from the terminal by typing:
 
 ```bash
 brew update && brew install llvm
